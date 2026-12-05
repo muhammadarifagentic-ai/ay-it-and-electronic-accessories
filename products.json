@@ -1,0 +1,254 @@
+{
+ "Headphones": [
+  [
+   "Wireless Bluetooth Headphones",
+   "Foldable, 20h battery",
+   1300
+  ],
+  [
+   "Gaming Headset with Mic",
+   "Over-ear, USB + 3.5mm",
+   2800
+  ],
+  [
+   "Over-ear Wired Headphones",
+   "Padded cushions",
+   1900
+  ],
+  [
+   "Noise-reducing Headset",
+   "Bluetooth 5.3, ANC",
+   4500
+  ]
+ ],
+ "Smart Watches": [
+  [
+   "Fitness Smart Watch",
+   "Steps, sleep, heart rate",
+   1650
+  ],
+  [
+   "Calling Smart Watch",
+   "Bluetooth calls, 1.8\" screen",
+   2650
+  ],
+  [
+   "Kids GPS Watch",
+   "Location + camera",
+   3000
+  ],
+  [
+   "AMOLED Smart Watch",
+   "Always-on display",
+   6500
+  ]
+ ],
+ "Speakers": [
+  [
+   "Mini Bluetooth Speaker",
+   "Pocket size, 5h play",
+   1200
+  ],
+  [
+   "LED Wireless Speaker",
+   "Fast charge, RGB lights",
+   2700
+  ],
+  [
+   "Waterproof Speaker",
+   "IPX6, 12h play",
+   4200
+  ],
+  [
+   "USB Soundbar for PC",
+   "Plug and play",
+   3500
+  ]
+ ],
+ "Chargers & Cables": [
+  [
+   "Type-C Charging Cable",
+   "1m, data + charge",
+   650
+  ],
+  [
+   "45W PD Fast Charger",
+   "USB-C single port",
+   999
+  ],
+  [
+   "3-in-1 Charging Cable",
+   "Micro, Type-C, Lightning",
+   899
+  ],
+  [
+   "Wireless Charging Pad",
+   "10W Qi",
+   1800
+  ]
+ ],
+ "Power Banks": [
+  [
+   "10000mAh Power Bank",
+   "Dual USB output",
+   2500
+  ],
+  [
+   "20000mAh Fast Charge",
+   "22.5W, LED display",
+   4500
+  ],
+  [
+   "Pocket Mini Power Bank",
+   "5000mAh, slim",
+   1900
+  ],
+  [
+   "30000mAh Power Bank",
+   "3 ports, 2 inputs",
+   6500
+  ]
+ ],
+ "Ring Lights": [
+  [
+   "6-inch Ring Light",
+   "USB, 3 light modes",
+   900
+  ],
+  [
+   "Desk Ring Light",
+   "With phone holder",
+   1500
+  ],
+  [
+   "10-inch Ring Light + Stand",
+   "Adjustable 2m stand",
+   2200
+  ],
+  [
+   "18-inch Studio Ring Light",
+   "Dimmable, remote",
+   5500
+  ]
+ ],
+ "Tripods & Stands": [
+  [
+   "Phone Desk Stand",
+   "Foldable, anti-slip",
+   500
+  ],
+  [
+   "Selfie Stick with Remote",
+   "Bluetooth shutter",
+   1100
+  ],
+  [
+   "Flexible Gorilla Tripod",
+   "Bendable legs",
+   1200
+  ],
+  [
+   "Adjustable Tripod 1.6m",
+   "Phone + camera mount",
+   1800
+  ]
+ ],
+ "Mobile Accessories": [
+  [
+   "Pop Socket Grip",
+   "Stick-on holder",
+   250
+  ],
+  [
+   "Tempered Glass Protector",
+   "9H hardness",
+   300
+  ],
+  [
+   "OTG Adapter",
+   "USB to Type-C",
+   350
+  ],
+  [
+   "Car Phone Holder",
+   "Air-vent mount",
+   700
+  ],
+  [
+   "Phone Cooling Fan",
+   "Clip-on, USB powered",
+   1300
+  ]
+ ],
+ "Computer Accessories": [
+  [
+   "Wireless Mouse",
+   "2.4GHz, silent click",
+   1100
+  ],
+  [
+   "USB Keyboard",
+   "Full size, spill resistant",
+   1400
+  ],
+  [
+   "Aluminium Laptop Stand",
+   "Foldable, 6 heights",
+   2800
+  ],
+  [
+   "USB-C Hub 5-in-1",
+   "HDMI, USB 3.0, SD",
+   3500
+  ],
+  [
+   "1080p Webcam",
+   "Built-in mic",
+   4500
+  ]
+ ],
+ "Mobile Covers": [
+  [
+   "Clear Silicone Case",
+   "Slim, anti-yellowing",
+   450
+  ],
+  [
+   "Shockproof Armor Case",
+   "Corner air cushions",
+   800
+  ],
+  [
+   "Leather Flip Cover",
+   "Card slots",
+   1200
+  ],
+  [
+   "Magnetic Charging Case",
+   "Wireless-charge ready",
+   1600
+  ]
+ ],
+ "Handsfree": [
+  [
+   "Wired Handsfree with Mic",
+   "3.5mm, in-ear",
+   349
+  ],
+  [
+   "Type-C Handsfree",
+   "Inline controls",
+   700
+  ],
+  [
+   "Metal Bass Earphones",
+   "Tangle-free cable",
+   750
+  ],
+  [
+   "Bluetooth Neckband",
+   "16h battery",
+   1500
+  ]
+ ]
+}
